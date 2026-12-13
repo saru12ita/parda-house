@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Business details (name, phone, WhatsApp, address, hours) live only in src/lib/site.ts — placeholders until the owner supplies real ones.
+- Products and gallery images are defined in src/lib/catalog.ts; pages render them through shared components in src/components/site.
+- Each section is its own route (/products, /services, /gallery, /about, /contact) for SEO; the home page previews all of them.
